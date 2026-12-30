@@ -7,9 +7,9 @@
   "use strict";
 
   const DEFAULT_CONFIG = {
-    studioName: "EduGov Digital Studio",
-    whatsappNumber: "6281234567890",
-    portalDemoUrl: "https://smpn5kendari.vercel.app",
+    studioName: "win-studio",
+    whatsappNumber: "6282346663971",
+    portalDemoUrl: "https://demosekolahkendari.my.id",
     defaultTheme: "dark"
   };
 
@@ -629,7 +629,7 @@
         );
         const cleanNumber = rawNumber.replace(/\D/g, "") || DEFAULT_CONFIG.whatsappNumber;
         const waUrl =
-          "https://wa.me/" + cleanNumber + "?text=" + encodeURIComponent(message);
+          "https://api.whatsapp.com/send?phone=" + cleanNumber + "&text=" + encodeURIComponent(message);
 
         window.open(waUrl, "_blank", "noopener,noreferrer");
         closeModal();
